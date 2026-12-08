@@ -773,9 +773,9 @@ addEventListener('appinstalled',()=>$('#installBtn').classList.add('hide'));
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 
 /* ---------------- versione, wizard ---------------- */
-const APP_VERSION='1.2.0',AUTHOR='Marco (Marketto)',REPO_URL='https://github.com/Marketto/turnotto';
+const APP_VERSION='1.2.1',AUTHOR='Marco (Marketto)',REPO_URL='https://github.com/Marketto/turnotto';
 /* novità per versione: chiavi cl.<versione>.<lettera> in lang/*.json */
-const CHANGELOG={'1.0.0':['a','b','c','d'],'1.0.1':[],'1.1.0':['a','b'],'1.2.0':['a','b','c','d']};
+const CHANGELOG={'1.0.0':['a','b','c','d'],'1.0.1':[],'1.1.0':['a','b'],'1.2.1':[],'1.2.0':['a','b','c','d']};
 const MKEY='turnotto.meta';
 const getMeta=()=>{try{return JSON.parse(localStorage.getItem(MKEY))||{}}catch(e){return{}}};
 const setMeta=m=>{try{localStorage.setItem(MKEY,JSON.stringify({...getMeta(),...m}))}catch(e){}};

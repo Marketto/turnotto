@@ -1,6 +1,6 @@
 {
   "name": "turnotto",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Kawaii shift planner PWA with Otto the owl. No backend, 39 languages.",
   "license": "MIT",

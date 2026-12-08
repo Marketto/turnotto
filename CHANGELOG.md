@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.1 — 2026-12-08
+- New app icon in the style of Ottoteca (app-forge, R04): Otto centred on the eyes, outlined and shaded, holding a shift calendar, on the same pink-lilac background as before.
+
 ## 1.2.0 — 2026-11-15
 - **Contract hours guaranteed**: each plan reaches each person's contract hours net of leave and permits, and never goes over them. A day of leave is worth weekly hours ÷ working days (new field "Working days per week"); hourly permits count their hours.
 - **Overtime only on request**: if slots stay uncovered, Otto asks whether to allow overtime (max hours per person adjustable), always within rest and weekly/fortnightly maximums. Overtime is shown per person and in the plan stats. Rules → "Maximum overtime" is now per plan (default 8 h).
