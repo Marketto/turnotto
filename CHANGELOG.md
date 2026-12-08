@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.2 — 2026-12-08
+- Maskable app icon fully inside the safe circle: on phones that crop the icon to a circle Otto no longer touches the edge (app-forge R04).
+
 ## 1.2.1 — 2026-12-08
 - New app icon in the style of Ottoteca (app-forge, R04): Otto centred on the eyes, outlined and shaded, holding a shift calendar, on the same pink-lilac background as before.
 
