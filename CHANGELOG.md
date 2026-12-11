@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Agent docs: every skill description now says when to use it (cheaper, more accurate skill choice).
+
 ## 1.2.2 — 2026-12-08
 - Maskable app icon fully inside the safe circle: on phones that crop the icon to a circle Otto no longer touches the edge (app-forge R04).
 

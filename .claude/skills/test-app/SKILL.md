@@ -1,6 +1,6 @@
 ---
 name: test-app
-description: Verifica completa di Turnotto (traduzioni, sintassi, build, test end-to-end, accessibilità WCAG 2.2 AA e layout su telefono/desktop in tema chiaro e notte).
+description: Verifica completa di Turnotto (traduzioni, sintassi, build, test end-to-end, accessibilità WCAG 2.2 AA e layout su telefono/desktop in tema chiaro e notte). Usala prima di consegnare o per «funziona?».
 ---
 # Test
 

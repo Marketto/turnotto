@@ -1,6 +1,6 @@
 ---
 name: release
-description: Pubblica una nuova versione di Turnotto con le novità mostrate dal wizard agli utenti esistenti.
+description: Pubblica una nuova versione di Turnotto con le novità mostrate dal wizard agli utenti esistenti. Usala per «pubblica», nuova versione.
 ---
 # Release
 

@@ -1,6 +1,6 @@
 ---
 name: add-language
-description: Aggiunge una nuova lingua a Turnotto (file di traduzione, selettore lingua, locale per date/numeri).
+description: Aggiunge una nuova lingua a Turnotto (file di traduzione, selettore lingua, locale per date/numeri). Usala per «aggiungi la lingua X».
 ---
 # Nuova lingua
 

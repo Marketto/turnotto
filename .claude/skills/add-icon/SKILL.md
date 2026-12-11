@@ -1,6 +1,6 @@
 ---
 name: add-icon
-description: Aggiunge o modifica un'icona del font kawaii "Turnotto Icons" (sorgente SVG → woff2 + CSS + catalogo).
+description: Aggiunge o modifica un'icona del font kawaii "Turnotto Icons" (sorgente SVG → woff2 + CSS + catalogo). Usala per un'icona nuova o cambiata.
 ---
 # Nuova icona
 
