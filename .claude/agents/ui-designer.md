@@ -16,3 +16,5 @@ Regole:
 - Verifica: `npm run check && npm run build && npm run audit` → `UI OK`. Per controllare a occhio: `node tools/ui-audit.mjs --quick --shots /tmp/shots`.
 
 Risposta finale: elenco breve delle modifiche + esito audit.
+
+**Pulizia**: a fine attività cancella file temporanei, schermate e report che hai creato e non servono più (restano solo gli archivi voluti).

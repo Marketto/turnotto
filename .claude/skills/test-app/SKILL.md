@@ -15,3 +15,5 @@ npm run e2e       # e2e (en it ja ru) + audit UI/accessibilità
 - `tools/ui-audit.mjs` (anche `npm run audit`): telefono piccolo, telefono, desktop × tema chiaro e notte, pulsante Installa visibile; axe-core (WCAG 2.2 AA) su wizard, 7 viste e 7 finestre; overflow e controlli fuori schermo; tastiera (skip link, Invio sulle celle, Esc che restituisce il focus). Deve stampare `UI OK`. Opzioni: `--quick`, `--shots dir`.
 
 Se fallisce: riporta le righe di errore (regola axe, stato, selettore), poi cerca la causa con `grep -n` nella sezione indicata (non leggere file interi). Per la correzione: `ui-designer`.
+
+**Pulizia**: a fine attività cancella file temporanei, schermate e report che hai creato e non servono più (restano solo gli archivi voluti).

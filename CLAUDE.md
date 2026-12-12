@@ -39,6 +39,7 @@ Scegli dalla tabella; usa l'agente `router` solo se il task non è chiaro.
 - Accessibilità WCAG 2.2 AA (`docs/ACCESSIBILITY.md`): pulsanti veri, `aria-label` sui pulsanti solo-icona, `aria-pressed` sui toggle, finestre solo con `modal()`.
 - Colori solo tramite token CSS validi in entrambi i temi; icone di interfaccia con `ic('nome')`, emoji solo come contenuto.
 - Ogni modifica va documentata: aggiorna il doc in `docs/` della parte toccata, `CHANGELOG.md` e, se cambia il modo di lavorare, la skill o l'agente relativo.
+- **Pulizia**: file temporanei, report, schermate e copie di prova li cancella a fine attività chi li ha creati (agente, skill, strumento, test), quando non servono più; restano solo gli archivi voluti.
 - Prima di consegnare: `npm run check && npm run build && npm run e2e`.
 
 ## Comandi

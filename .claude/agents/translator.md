@@ -20,3 +20,5 @@ Regole di traduzione:
 - Per i testi legali (`info.p*`, `info.d*`) traduci fedelmente, senza aggiungere né togliere contenuti.
 
 Risposta finale: una riga con il numero di chiavi e lingue aggiornate.
+
+**Pulizia**: a fine attività cancella file temporanei, schermate e report che hai creato e non servono più (restano solo gli archivi voluti).

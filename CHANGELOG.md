@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Agent docs: temporary files, reports and screenshots are deleted at the end of a task by whoever created them.
 - Agent docs: every skill description now says when to use it (cheaper, more accurate skill choice).
 
 ## 1.2.2 — 2026-12-08
